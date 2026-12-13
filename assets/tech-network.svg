@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Abstract Computer Systems and Network Security Illustration</title>
+  <desc id="svgDesc">Geometric network nodes, concentric security rings, and clean grid lines in navy, blue, and cyan.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="480" height="480" rx="24" fill="#0f172a" />
+  <rect width="480" height="480" rx="24" fill="url(#grid)" />
+  <rect width="480" height="480" rx="24" fill="url(#bgGlow)" />
+
+  <!-- Concentric rings -->
+  <circle cx="240" cy="240" r="168" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="6 8" />
+  <circle cx="240" cy="240" r="124" fill="none" stroke="#3b82f6" stroke-opacity="0.24" stroke-width="1.25" />
+  <circle cx="240" cy="240" r="82" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1" />
+
+  <!-- Network connection lines -->
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5">
+    <line x1="240" y1="240" x2="112" y2="128" />
+    <line x1="240" y1="240" x2="368" y2="124" />
+    <line x1="240" y1="240" x2="386" y2="274" />
+    <line x1="240" y1="240" x2="326" y2="378" />
+    <line x1="240" y1="240" x2="138" y2="364" />
+    <line x1="240" y1="240" x2="90" y2="252" />
+    <line x1="112" y1="128" x2="240" y2="72" stroke-opacity="0.22" />
+    <line x1="240" y1="72" x2="368" y2="124" stroke-opacity="0.22" />
+    <line x1="368" y1="124" x2="386" y2="274" stroke-opacity="0.22" />
+    <line x1="138" y1="364" x2="326" y2="378" stroke-opacity="0.22" />
+  </g>
+
+  <!-- Outer nodes -->
+  <g>
+    <circle cx="240" cy="72" r="5" fill="#38bdf8" />
+    <circle cx="112" cy="128" r="7" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="368" cy="124" r="7" fill="#0f172a" stroke="#3b82f6" stroke-width="2" />
+    <circle cx="386" cy="274" r="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="326" cy="378" r="7" fill="#0f172a" stroke="#3b82f6" stroke-width="2" />
+    <circle cx="138" cy="364" r="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="90" cy="252" r="5" fill="#3b82f6" />
+  </g>
+
+  <!-- Central security / systems hexagon emblem -->
+  <polygon points="240,176 296,208 296,272 240,304 184,272 184,208" fill="url(#shieldFill)" stroke="url(#accentStroke)" stroke-width="2" />
+  <polygon points="240,194 280,217 280,263 240,286 200,263 200,217" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+
+  <!-- Minimal lock / node icon at center -->
+  <rect x="224" y="236" width="32" height="24" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8" />
+  <path d="M231 236v-6a9 9 0 0 1 18 0v6" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="240" cy="248" r="2.5" fill="#38bdf8" />
+</svg>
